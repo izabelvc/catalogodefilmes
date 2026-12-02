@@ -1,45 +1,46 @@
 
-/* CONFIGURAÇÕES GERAIS */
+/* RESET */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* FUNDO DA PÁGINA */
 body {
-    background-color: #141414;
-    color: white;
-    font-family: Arial, Helvetica, sans-serif;
-    line-height: 1.6;
+    background-color: #0b1020;
+    color: #f5f5f5;
+    font-family: Arial, sans-serif;
 }
 
 /* CABEÇALHO */
 .cabeçalho {
-    background: linear-gradient(135deg, #000000, #8b0000);
-    padding: 30px;
+    background: linear-gradient(to right, #101a35, #243b63);
     text-align: center;
-    border-bottom: 4px solid #e50914;
+    padding: 40px 20px;
+    border-bottom: 3px solid #d4af37;
 }
 
 .cabeçalho-título {
-    color: #ffffff;
-    font-size: 38px;
+    font-size: 40px;
+    color: #d4af37;
     text-transform: uppercase;
-    letter-spacing: 3px;
-    margin-bottom: 20px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
 }
 
 .imagem-filme1 {
-    width: 250px;
-    height: 350px;
+    width: 220px;
+    height: 320px;
     object-fit: cover;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(229, 9, 20, 0.5);
+    border-radius: 15px;
+    border: 3px solid #d4af37;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
 }
 
-/* ÁREA PRINCIPAL */
+/* CONTEÚDO */
 main {
-    max-width: 1100px;
+    max-width: 1200px;
     margin: 40px auto;
     padding: 20px;
 }
@@ -47,51 +48,51 @@ main {
 .filmes {
     display: flex;
     flex-direction: column;
-    gap: 35px;
+    gap: 30px;
 }
 
-/* TÍTULOS DOS FILMES */
+/* TÍTULOS */
 h2, h3, h4 {
-    color: #e50914;
-    font-size: 28px;
+    color: #d4af37;
+    font-size: 27px;
     margin: 20px 0;
-    text-transform: uppercase;
-    border-left: 5px solid #e50914;
-    padding-left: 12px;
+    letter-spacing: 2px;
 }
 
-/* ORGANIZAÇÃO DOS FILMES */
+/* CARDS DOS FILMES */
 .filme-1,
 .filme-2,
 .filme-3,
 .filme-4 {
-    background-color: #222222;
+    background: #17233e;
+    border: 1px solid #34476b;
+    border-radius: 18px;
     padding: 25px;
     margin-bottom: 25px;
-    border-radius: 15px;
     display: flex;
     align-items: center;
-    gap: 25px;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
-    transition: transform 0.3s, box-shadow 0.3s;
+    gap: 30px;
+    transition: 0.4s;
 }
 
 .filme-1:hover,
 .filme-2:hover,
 .filme-3:hover,
 .filme-4:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 25px rgba(229, 9, 20, 0.3);
+    transform: scale(1.02);
+    border-color: #d4af37;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
-/* IMAGENS */
+/* PÔSTERES */
 .imagem-filme2,
 .imagem-filme3,
 .imagem-filme4 {
-    width: 180px;
-    height: 260px;
+    width: 190px;
+    height: 270px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 12px;
+    border: 2px solid #d4af37;
     flex-shrink: 0;
 }
 
@@ -100,35 +101,35 @@ h2, h3, h4 {
 .sinopse2,
 .sinopse3,
 .sinopse4 {
-    color: #dddddd;
+    color: #dce3f0;
     font-size: 15px;
+    line-height: 1.8;
     text-align: justify;
-    white-space: pre-line;
 }
 
 /* RODAPÉ */
 .rodapé {
-    background-color: #080808;
-    padding: 30px;
+    background-color: #070b16;
+    padding: 35px;
     text-align: center;
-    border-top: 3px solid #e50914;
+    border-top: 3px solid #d4af37;
 }
 
 .rodapé p {
-    color: #aaaaaa;
+    color: #d4af37;
+    font-size: 17px;
     margin-bottom: 20px;
-    font-size: 16px;
 }
 
-/* LOGOS DOS STREAMINGS */
+/* LOGOS */
 .imagem-netflix,
 .imagem-prime.video,
 .imagem-disneyplus {
     width: 130px;
     height: 65px;
     object-fit: contain;
-    margin: 10px 15px;
-    transition: transform 0.3s;
+    margin: 10px;
+    transition: 0.3s;
 }
 
 .imagem-netflix:hover,
@@ -137,11 +138,11 @@ h2, h3, h4 {
     transform: scale(1.15);
 }
 
-/* RESPONSIVIDADE PARA CELULAR */
+/* CELULAR */
 @media (max-width: 700px) {
 
     .cabeçalho-título {
-        font-size: 26px;
+        font-size: 27px;
     }
 
     .filme-1,
@@ -149,7 +150,12 @@ h2, h3, h4 {
     .filme-3,
     .filme-4 {
         flex-direction: column;
-        text-align: center;
+        padding: 20px;
+    }
+
+    .imagem-filme1 {
+        width: 190px;
+        height: 270px;
     }
 
     .imagem-filme2,
@@ -164,17 +170,13 @@ h2, h3, h4 {
     .sinopse3,
     .sinopse4 {
         font-size: 14px;
-        text-align: left;
     }
 
-    h2, h3, h4 {
-        font-size: 23px;
+    .cabeçalho {
+        padding: 25px 10px;
     }
 
-    .imagem-netflix,
-    .imagem-prime.video,
-    .imagem-disneyplus {
-        width: 100px;
+    .rodapé {
+        padding: 20px 10px;
     }
 }
-
