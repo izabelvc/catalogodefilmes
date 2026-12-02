@@ -1,14 +1,180 @@
-body {
-    background-color: #006400;
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.cabecalho {
-  margin-bottom: 0px;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  border: 2px solid green;
-  background-image: url (wp9212011.jpg);
-  background-size: cover;
-  background-position: 50% 75%;
+body {
+    background-color: #141414;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
 }
+
+/* CABEÇALHO */
+.cabeçalho {
+    background: linear-gradient(135deg, #000000, #8b0000);
+    padding: 30px;
+    text-align: center;
+    border-bottom: 4px solid #e50914;
+}
+
+.cabeçalho-título {
+    color: #ffffff;
+    font-size: 38px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.imagem-filme1 {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(229, 9, 20, 0.5);
+}
+
+/* ÁREA PRINCIPAL */
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.filmes {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+/* TÍTULOS DOS FILMES */
+h2, h3, h4 {
+    color: #e50914;
+    font-size: 28px;
+    margin: 20px 0;
+    text-transform: uppercase;
+    border-left: 5px solid #e50914;
+    padding-left: 12px;
+}
+
+/* ORGANIZAÇÃO DOS FILMES */
+.filme-1,
+.filme-2,
+.filme-3,
+.filme-4 {
+    background-color: #222222;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.filme-1:hover,
+.filme-2:hover,
+.filme-3:hover,
+.filme-4:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(229, 9, 20, 0.3);
+}
+
+/* IMAGENS */
+.imagem-filme2,
+.imagem-filme3,
+.imagem-filme4 {
+    width: 180px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+/* SINOPSES */
+.sinopse,
+.sinopse2,
+.sinopse3,
+.sinopse4 {
+    color: #dddddd;
+    font-size: 15px;
+    text-align: justify;
+    white-space: pre-line;
+}
+
+/* RODAPÉ */
+.rodapé {
+    background-color: #080808;
+    padding: 30px;
+    text-align: center;
+    border-top: 3px solid #e50914;
+}
+
+.rodapé p {
+    color: #aaaaaa;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* LOGOS DOS STREAMINGS */
+.imagem-netflix,
+.imagem-prime.video,
+.imagem-disneyplus {
+    width: 130px;
+    height: 65px;
+    object-fit: contain;
+    margin: 10px 15px;
+    transition: transform 0.3s;
+}
+
+.imagem-netflix:hover,
+.imagem-prime.video:hover,
+.imagem-disneyplus:hover {
+    transform: scale(1.15);
+}
+
+/* RESPONSIVIDADE PARA CELULAR */
+@media (max-width: 700px) {
+
+    .cabeçalho-título {
+        font-size: 26px;
+    }
+
+    .filme-1,
+    .filme-2,
+    .filme-3,
+    .filme-4 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagem-filme2,
+    .imagem-filme3,
+    .imagem-filme4 {
+        width: 200px;
+        height: 280px;
+    }
+
+    .sinopse,
+    .sinopse2,
+    .sinopse3,
+    .sinopse4 {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    h2, h3, h4 {
+        font-size: 23px;
+    }
+
+    .imagem-netflix,
+    .imagem-prime.video,
+    .imagem-disneyplus {
+        width: 100px;
+    }
+}
+
